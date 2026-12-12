@@ -1,0 +1,8 @@
+
+FIONA
+race: dwarf
+eyes: purple
+hair: long, wavy and grey
+personality: rude, mysterious, confident
+style: antique, emo
+_______________________________________________
